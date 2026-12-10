@@ -678,6 +678,62 @@
             margin-top: 25px;
         }
 
+
+        .production-reels {
+            margin-top: 55px;
+        }
+
+        .production-reels-header {
+            text-align: center;
+            margin-bottom: 28px;
+        }
+
+        .production-reels-header h3 {
+            color: var(--white);
+            font-size: 2rem;
+            margin-bottom: 8px;
+        }
+
+        .production-reels-header p {
+            color: var(--text-secondary);
+        }
+
+        .reels-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 24px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .reel-card {
+            min-width: 0;
+            padding: 12px;
+            background: var(--bg-secondary);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .reel-card iframe {
+            display: block;
+            width: 100%;
+            height: 610px;
+            border: 0;
+            border-radius: 8px;
+            background: #000;
+        }
+
+        .reel-link {
+            display: inline-block;
+            margin: 12px 4px 2px;
+            color: var(--orange);
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .reel-link:hover { text-decoration: underline; }
+
         .production-list li {
             display: flex;
             align-items: center;
@@ -1051,6 +1107,15 @@
         }
 
         @media (max-width: 768px) {
+            .reels-grid {
+                grid-template-columns: 1fr;
+                max-width: 480px;
+            }
+
+            .reel-card iframe {
+                height: 590px;
+            }
+
             .hamburger {
                 display: block;
             }
@@ -1358,6 +1423,41 @@
                             <li><i class="fa-solid fa-circle-check"></i> Escoamento e valorização da citricultura baiana</li>
                             <li><i class="fa-solid fa-circle-check"></i> Gestão cooperativa transparente</li>
                         </ul>
+                    </div>
+                </div>
+
+                <div class="production-reels">
+                    <div class="production-reels-header">
+                        <h3>Vídeos da nossa produção</h3>
+                        <p>Acompanhe um pouco do trabalho e da força dos nossos cooperados.</p>
+                    </div>
+                    <div class="reels-grid">
+                        <article class="reel-card">
+                            <iframe
+                                src="https://www.instagram.com/reel/DfDM7j4PnPD/embed"
+                                title="Vídeo da CoopCitricus no Instagram 1"
+                                loading="lazy"
+                                allowtransparency="true"
+                                allow="encrypted-media; picture-in-picture; web-share"
+                                scrolling="no">
+                            </iframe>
+                            <a class="reel-link" href="https://www.instagram.com/reel/DfDM7j4PnPD/" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-instagram"></i> Assistir no Instagram
+                            </a>
+                        </article>
+                        <article class="reel-card">
+                            <iframe
+                                src="https://www.instagram.com/reel/DgYS_qrCCGJ/embed"
+                                title="Vídeo da CoopCitricus no Instagram 2"
+                                loading="lazy"
+                                allowtransparency="true"
+                                allow="encrypted-media; picture-in-picture; web-share"
+                                scrolling="no">
+                            </iframe>
+                            <a class="reel-link" href="https://www.instagram.com/reel/DgYS_qrCCGJ/" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-instagram"></i> Assistir no Instagram
+                            </a>
+                        </article>
                     </div>
                 </div>
             </div>
